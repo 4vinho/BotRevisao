@@ -1,0 +1,15 @@
+GOOGLE_SHEET_URL: "https://docs.google.com/spreadsheets/d/1icNYscCb5sCOrcc19sl4iPQzBDkthAoX7TCDM9jDCbk/edit?gid=848572762#gid=848572762"
+PDF_FOLDER_PATH: "C:/Users/Administrator/Desktop/Petrobras"
+OBSIDIAN_OUTPUT_PATH: "C:/Users/Administrator/Documents/Obsidian Vault"
+TIMEZONE: "America/Sao_Paulo"
+TARGET_DATE: "25/05/2026"
+QUESTIONS_PER_SUBJECT: 5
+CONTENT_SELECTION_MODE: "toc_only"
+TOC_MAX_SCAN_PAGES: 12
+TOC_MAX_SECTION_PAGES: 10
+TOC_MIN_MATCH_SCORE: 0.55
+MAX_SOURCE_CHARS: 6000
+LLM_BACKEND: "codex_cli"
+CODEX_COMMAND: "C:/Users/Administrator/AppData/Local/Volta/bin/codex.cmd"
+CODEX_MODEL: "gpt-5.4-mini"
+LOGS_DIR: "logs"
